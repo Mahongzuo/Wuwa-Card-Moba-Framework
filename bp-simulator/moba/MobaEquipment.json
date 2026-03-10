@@ -1,0 +1,1872 @@
+[
+    {
+        "id": "白昼之脊",
+        "name": "白昼之脊",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 47,
+        "secondary": "暴击：5.4%",
+        "exclusive": null,
+        "icon": "Images/weapon/白昼之脊.png",
+        "stats": {
+            "atk": 94,
+            "hp": 500,
+            "skillDmg": 0.1,
+            "ultDmg": 0.1,
+            "crit": 0.054000000000000006
+        }
+    },
+    {
+        "id": "光影双生",
+        "name": "光影双生",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 47,
+        "secondary": "暴击伤害：10.8%",
+        "exclusive": null,
+        "icon": "Images/weapon/光影双生.png",
+        "stats": {
+            "atk": 94,
+            "hp": 500,
+            "skillDmg": 0.1,
+            "ultDmg": 0.1,
+            "crit": 0.10800000000000001
+        }
+    },
+    {
+        "id": "永远的启明星",
+        "name": "永远的启明星",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 47,
+        "secondary": "暴击率：5.4%",
+        "exclusive": null,
+        "icon": "Images/weapon/永远的启明星.png",
+        "stats": {
+            "atk": 94,
+            "hp": 500,
+            "skillDmg": 0.1,
+            "ultDmg": 0.1,
+            "crit": 0.054000000000000006
+        }
+    },
+    {
+        "id": "昙切",
+        "name": "昙切",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 40,
+        "secondary": "暴击率：8.0%",
+        "exclusive": null,
+        "icon": "Images/weapon/昙切.png",
+        "stats": {
+            "atk": 80,
+            "hp": 500,
+            "skillDmg": 0.1,
+            "ultDmg": 0.1,
+            "crit": 0.08
+        }
+    },
+    {
+        "id": "焰痕",
+        "name": "焰痕",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 587,
+        "secondary": "暴击伤害：48.6%",
+        "exclusive": null,
+        "icon": "Images/weapon/焰痕.png",
+        "stats": {
+            "atk": 1174,
+            "hp": 500,
+            "skillDmg": 0.1,
+            "ultDmg": 0.1,
+            "crit": 0.486
+        }
+    },
+    {
+        "id": "宙算仪轨",
+        "name": "宙算仪轨",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 33,
+        "secondary": "共鸣效率：17.1%",
+        "exclusive": null,
+        "icon": "Images/weapon/宙算仪轨.png",
+        "stats": {
+            "atk": 66,
+            "hp": 500,
+            "skillDmg": 0.1,
+            "ultDmg": 0.1,
+            "crit": 0
+        }
+    },
+    {
+        "id": "驭冕铸雷之权",
+        "name": "驭冕铸雷之权",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 54,
+        "secondary": "暴击率：2.7%",
+        "exclusive": null,
+        "icon": "Images/weapon/驭冕铸雷之权.png",
+        "stats": {
+            "atk": 108,
+            "hp": 500,
+            "skillDmg": 0.1,
+            "ultDmg": 0.1,
+            "crit": 0.027000000000000003
+        }
+    },
+    {
+        "id": "万物持存的注释",
+        "name": "万物持存的注释",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 40,
+        "secondary": "暴击：8.0%",
+        "exclusive": null,
+        "icon": "Images/weapon/万物持存的注释.png",
+        "stats": {
+            "atk": 80,
+            "hp": 500,
+            "skillDmg": 0.1,
+            "ultDmg": 0.1,
+            "crit": 0.08
+        }
+    },
+    {
+        "id": "溢彩荧辉",
+        "name": "溢彩荧辉",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 587,
+        "secondary": "暴击率：24.3%",
+        "exclusive": null,
+        "icon": "Images/weapon/溢彩荧辉.png",
+        "stats": {
+            "atk": 1174,
+            "hp": 500,
+            "skillDmg": 0.1,
+            "ultDmg": 0.1,
+            "crit": 0.243
+        }
+    },
+    {
+        "id": "不屈命定之冠",
+        "name": "不屈命定之冠",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 412,
+        "secondary": "生命：72.2%",
+        "exclusive": null,
+        "icon": "Images/weapon/不屈命定之冠.png",
+        "stats": {
+            "atk": 824,
+            "hp": 500,
+            "skillDmg": 0.1,
+            "ultDmg": 0.1,
+            "crit": 0
+        }
+    },
+    {
+        "id": "林间的咏叹调",
+        "name": "林间的咏叹调",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 500,
+        "secondary": "暴击率：36.0%",
+        "exclusive": null,
+        "icon": "Images/weapon/林间的咏叹调.png",
+        "stats": {
+            "atk": 1000,
+            "hp": 500,
+            "skillDmg": 0.1,
+            "ultDmg": 0.1,
+            "crit": 0.36
+        }
+    },
+    {
+        "id": "镭射切变",
+        "name": "镭射切变",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 587,
+        "secondary": "共鸣效率：38.8%",
+        "exclusive": null,
+        "icon": "Images/weapon/镭射切变.png",
+        "stats": {
+            "atk": 1174,
+            "hp": 500,
+            "skillDmg": 0.1,
+            "ultDmg": 0.1,
+            "crit": 0
+        }
+    },
+    {
+        "id": "玻色星仪",
+        "name": "玻色星仪",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 525,
+        "secondary": "共鸣效率：38.8%",
+        "exclusive": null,
+        "icon": "Images/weapon/玻色星仪.png",
+        "stats": {
+            "atk": 1050,
+            "hp": 500,
+            "skillDmg": 0.1,
+            "ultDmg": 0.1,
+            "crit": 0
+        }
+    },
+    {
+        "id": "脉冲协臂",
+        "name": "脉冲协臂",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 587,
+        "secondary": "暴击：24.3%",
+        "exclusive": null,
+        "icon": "Images/weapon/脉冲协臂.png",
+        "stats": {
+            "atk": 1174,
+            "hp": 500,
+            "skillDmg": 0.30000000000000004,
+            "ultDmg": 0.5,
+            "crit": 0.243
+        }
+    },
+    {
+        "id": "相位涟漪",
+        "name": "相位涟漪",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 587,
+        "secondary": "暴击伤害：48.6%",
+        "exclusive": null,
+        "icon": "Images/weapon/相位涟漪.png",
+        "stats": {
+            "atk": 1174,
+            "hp": 500,
+            "skillDmg": 0.1,
+            "ultDmg": 0.1,
+            "crit": 0.486
+        }
+    },
+    {
+        "id": "源能机锋",
+        "name": "源能机锋",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 587,
+        "secondary": "暴击伤害：48.6%",
+        "exclusive": null,
+        "icon": "Images/weapon/源能机锋.png",
+        "stats": {
+            "atk": 1761,
+            "hp": 500,
+            "skillDmg": 0.35,
+            "ultDmg": 0.1,
+            "crit": 0.486
+        }
+    },
+    {
+        "id": "幽冥的忘忧章",
+        "name": "幽冥的忘忧章",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 587,
+        "secondary": "暴击：24.3%",
+        "exclusive": null,
+        "icon": "Images/weapon/幽冥的忘忧章.png",
+        "stats": {
+            "atk": 1174,
+            "hp": 500,
+            "skillDmg": 0.1,
+            "ultDmg": 0.1,
+            "crit": 0.243
+        }
+    },
+    {
+        "id": "海的呢喃",
+        "name": "海的呢喃",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 500,
+        "secondary": "暴击伤害：72.0%",
+        "exclusive": null,
+        "icon": "Images/weapon/海的呢喃.png",
+        "stats": {
+            "atk": 1000,
+            "hp": 500,
+            "skillDmg": 0.1,
+            "ultDmg": 0.1,
+            "crit": 0.72
+        }
+    },
+    {
+        "id": "和光回唱",
+        "name": "和光回唱",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 40,
+        "secondary": "暴击率：8.0%",
+        "exclusive": null,
+        "icon": "Images/weapon/和光回唱.png",
+        "stats": {
+            "atk": 80,
+            "hp": 500,
+            "skillDmg": 0.1,
+            "ultDmg": 0.1,
+            "crit": 0.08
+        }
+    },
+    {
+        "id": "裁竹",
+        "name": "裁竹",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 47,
+        "secondary": "暴击率：5.4%",
+        "exclusive": null,
+        "icon": "Images/weapon/裁竹.png",
+        "stats": {
+            "atk": 94,
+            "hp": 500,
+            "skillDmg": 0.1,
+            "ultDmg": 0.1,
+            "crit": 0.054000000000000006
+        }
+    },
+    {
+        "id": "焰光裁定",
+        "name": "焰光裁定",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 587,
+        "secondary": "暴击伤害：48.6%",
+        "exclusive": null,
+        "icon": "Images/weapon/焰光裁定.png",
+        "stats": {
+            "atk": 1174,
+            "hp": 500,
+            "skillDmg": 0.1,
+            "ultDmg": 0.1,
+            "crit": 0.486
+        }
+    },
+    {
+        "id": "死与舞",
+        "name": "死与舞",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 40,
+        "secondary": "暴击伤害：16.0%",
+        "exclusive": null,
+        "icon": "Images/weapon/死与舞.png",
+        "stats": {
+            "atk": 80,
+            "hp": 500,
+            "skillDmg": 0.1,
+            "ultDmg": 0.1,
+            "crit": 0.16
+        }
+    },
+    {
+        "id": "星序协响",
+        "name": "星序协响",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 33,
+        "secondary": "共鸣效率：17.1%",
+        "exclusive": "守岸人",
+        "icon": "Images/weapon/星序协响.png",
+        "stats": {
+            "atk": 66,
+            "hp": 500,
+            "skillDmg": 0.30000000000000004,
+            "ultDmg": 0.5,
+            "crit": 0
+        }
+    },
+    {
+        "id": "血誓盟约",
+        "name": "血誓盟约",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 587,
+        "secondary": "共鸣效率：38.8%",
+        "exclusive": null,
+        "icon": "Images/weapon/血誓盟约.png",
+        "stats": {
+            "atk": 1174,
+            "hp": 500,
+            "skillDmg": 0.1,
+            "ultDmg": 0.1,
+            "crit": 0
+        }
+    },
+    {
+        "id": "裁春",
+        "name": "裁春",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 47,
+        "secondary": "暴击率：5.4%",
+        "exclusive": "椿",
+        "icon": "Images/weapon/裁春.png",
+        "stats": {
+            "atk": 94,
+            "hp": 500,
+            "skillDmg": 0.1,
+            "ultDmg": 0.1,
+            "crit": 0.054000000000000006
+        }
+    },
+    {
+        "id": "诸方玄枢",
+        "name": "诸方玄枢",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 47,
+        "secondary": "暴击：5.4%",
+        "exclusive": "相里要",
+        "icon": "Images/weapon/诸方玄枢.png",
+        "stats": {
+            "atk": 94,
+            "hp": 500,
+            "skillDmg": 0.1,
+            "ultDmg": 0.1,
+            "crit": 0.054000000000000006
+        }
+    },
+    {
+        "id": "琼枝冰绡",
+        "name": "琼枝冰绡",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 500,
+        "secondary": "暴击伤害：72.0%",
+        "exclusive": "折枝",
+        "icon": "Images/weapon/琼枝冰绡.png",
+        "stats": {
+            "atk": 1000,
+            "hp": 500,
+            "skillDmg": 0.1,
+            "ultDmg": 0.1,
+            "crit": 0.72
+        }
+    },
+    {
+        "id": "赫奕流明",
+        "name": "赫奕流明",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 47,
+        "secondary": "暴击伤害：10.8%",
+        "exclusive": "长离",
+        "icon": "Images/weapon/赫奕流明.png",
+        "stats": {
+            "atk": 94,
+            "hp": 500,
+            "skillDmg": 0.1,
+            "ultDmg": 0.1,
+            "crit": 0.10800000000000001
+        }
+    },
+    {
+        "id": "时和岁稔",
+        "name": "时和岁稔",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 0,
+        "secondary": "暴击率：22.1%",
+        "exclusive": "今汐",
+        "icon": "Images/weapon/时和岁稔.png",
+        "stats": {
+            "atk": 0,
+            "hp": 500,
+            "skillDmg": 0.1,
+            "ultDmg": 0.1,
+            "crit": 0.221
+        }
+    },
+    {
+        "id": "掣傀之手",
+        "name": "掣傀之手",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 40,
+        "secondary": "暴击率：8.0%",
+        "exclusive": "吟霖",
+        "icon": "Images/weapon/掣傀之手.png",
+        "stats": {
+            "atk": 80,
+            "hp": 500,
+            "skillDmg": 0.1,
+            "ultDmg": 0.1,
+            "crit": 0.08
+        }
+    },
+    {
+        "id": "苍鳞千嶂",
+        "name": "苍鳞千嶂",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 587,
+        "secondary": "暴击伤害：48.6%",
+        "exclusive": "忌炎",
+        "icon": "Images/weapon/苍鳞千嶂.png",
+        "stats": {
+            "atk": 1174,
+            "hp": 500,
+            "skillDmg": 0.1,
+            "ultDmg": 0.1,
+            "crit": 0.486
+        }
+    },
+    {
+        "id": "浩境粼光",
+        "name": "浩境粼光",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 47,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/浩境粼光.png",
+        "stats": {
+            "atk": 94,
+            "hp": 500,
+            "skillDmg": 0.1,
+            "ultDmg": 0.1,
+            "crit": 0
+        }
+    },
+    {
+        "id": "千古洑流",
+        "name": "千古洑流",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 47,
+        "secondary": "暴击率：5.4%",
+        "exclusive": null,
+        "icon": "Images/weapon/千古洑流.png",
+        "stats": {
+            "atk": 94,
+            "hp": 500,
+            "skillDmg": 0.1,
+            "ultDmg": 0.1,
+            "crit": 0.054000000000000006
+        }
+    },
+    {
+        "id": "停驻之烟",
+        "name": "停驻之烟",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 47,
+        "secondary": "暴击率：5.4%",
+        "exclusive": null,
+        "icon": "Images/weapon/停驻之烟.png",
+        "stats": {
+            "atk": 94,
+            "hp": 500,
+            "skillDmg": 0.1,
+            "ultDmg": 0.1,
+            "crit": 0.054000000000000006
+        }
+    },
+    {
+        "id": "擎渊怒涛",
+        "name": "擎渊怒涛",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 47,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/擎渊怒涛.png",
+        "stats": {
+            "atk": 94,
+            "hp": 500,
+            "skillDmg": 0.1,
+            "ultDmg": 0.1,
+            "crit": 0
+        }
+    },
+    {
+        "id": "漪澜浮录",
+        "name": "漪澜浮录",
+        "rarity": 5,
+        "price": 3600,
+        "atk": 40,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/漪澜浮录.png",
+        "stats": {
+            "atk": 80,
+            "hp": 500,
+            "skillDmg": 0.1,
+            "ultDmg": 0.1,
+            "crit": 0
+        }
+    },
+    {
+        "id": "翼锋",
+        "name": "翼锋",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 412,
+        "secondary": "暴击率：20.2%",
+        "exclusive": null,
+        "icon": "Images/weapon/翼锋.png",
+        "stats": {
+            "atk": 1236,
+            "hp": 0,
+            "skillDmg": 0.15000000000000002,
+            "ultDmg": 0,
+            "crit": 0.20199999999999999
+        }
+    },
+    {
+        "id": "曜光",
+        "name": "曜光",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 412,
+        "secondary": "暴击伤害：40.5%",
+        "exclusive": null,
+        "icon": "Images/weapon/曜光.png",
+        "stats": {
+            "atk": 824,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0.405
+        }
+    },
+    {
+        "id": "凌空",
+        "name": "凌空",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 412,
+        "secondary": "暴击伤害：40.5%",
+        "exclusive": null,
+        "icon": "Images/weapon/凌空.png",
+        "stats": {
+            "atk": 824,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0.405
+        }
+    },
+    {
+        "id": "阳焰",
+        "name": "阳焰",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 412,
+        "secondary": "暴击率：20.2%",
+        "exclusive": null,
+        "icon": "Images/weapon/阳焰.png",
+        "stats": {
+            "atk": 824,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0.20199999999999999
+        }
+    },
+    {
+        "id": "金穹",
+        "name": "金穹",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 412,
+        "secondary": "暴击伤害：40.5%",
+        "exclusive": null,
+        "icon": "Images/weapon/金穹.png",
+        "stats": {
+            "atk": 824,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0.405
+        }
+    },
+    {
+        "id": "大海的馈赠",
+        "name": "大海的馈赠",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 462,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/大海的馈赠.png",
+        "stats": {
+            "atk": 924,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "虚饰的华尔兹",
+        "name": "虚饰的华尔兹",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 462,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/虚饰的华尔兹.png",
+        "stats": {
+            "atk": 924,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "叙别的罗曼史",
+        "name": "叙别的罗曼史",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 462,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/叙别的罗曼史.png",
+        "stats": {
+            "atk": 924,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "酩酊的英雄志",
+        "name": "酩酊的英雄志",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 462,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/酩酊的英雄志.png",
+        "stats": {
+            "atk": 924,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "风流的寓言诗",
+        "name": "风流的寓言诗",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 37,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/风流的寓言诗.png",
+        "stats": {
+            "atk": 74,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "容赦的沉思录",
+        "name": "容赦的沉思录",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 462,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/容赦的沉思录.png",
+        "stats": {
+            "atk": 924,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "渊海回声",
+        "name": "渊海回声",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 337,
+        "secondary": "共鸣效率：51.8%",
+        "exclusive": null,
+        "icon": "Images/weapon/渊海回声.png",
+        "stats": {
+            "atk": 674,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "心之锚",
+        "name": "心之锚",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 462,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/心之锚.png",
+        "stats": {
+            "atk": 924,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "凋亡频移",
+        "name": "凋亡频移",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 37,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/凋亡频移.png",
+        "stats": {
+            "atk": 74,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "永续坍缩",
+        "name": "永续坍缩",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 37,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/永续坍缩.png",
+        "stats": {
+            "atk": 74,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "悖论喷流",
+        "name": "悖论喷流",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 37,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/悖论喷流.png",
+        "stats": {
+            "atk": 74,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "尘云旋臂",
+        "name": "尘云旋臂",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 37,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/尘云旋臂.png",
+        "stats": {
+            "atk": 74,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "核熔星盘",
+        "name": "核熔星盘",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 37,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/核熔星盘.png",
+        "stats": {
+            "atk": 74,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "飞景",
+        "name": "飞景",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 387,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/飞景.png",
+        "stats": {
+            "atk": 774,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "奔雷",
+        "name": "奔雷",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 387,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/奔雷.png",
+        "stats": {
+            "atk": 774,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "金掌",
+        "name": "金掌",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 33,
+        "secondary": "暴击率：4.5%",
+        "exclusive": null,
+        "icon": "Images/weapon/金掌.png",
+        "stats": {
+            "atk": 66,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0.045
+        }
+    },
+    {
+        "id": "清音",
+        "name": "清音",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 33,
+        "secondary": "暴击率：4.5%",
+        "exclusive": null,
+        "icon": "Images/weapon/清音.png",
+        "stats": {
+            "atk": 66,
+            "hp": 0,
+            "skillDmg": 0.12,
+            "ultDmg": 0.24,
+            "crit": 0.045
+        }
+    },
+    {
+        "id": "异响空灵",
+        "name": "异响空灵",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 27,
+        "secondary": "共鸣效率：11.5%",
+        "exclusive": null,
+        "icon": "Images/weapon/异响空灵.png",
+        "stats": {
+            "atk": 54,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "行进序曲",
+        "name": "行进序曲",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 27,
+        "secondary": "共鸣效率：11.5%",
+        "exclusive": null,
+        "icon": "Images/weapon/行进序曲.png",
+        "stats": {
+            "atk": 54,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "华彩乐段",
+        "name": "华彩乐段",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 0,
+        "secondary": "共鸣效率：20.4%",
+        "exclusive": null,
+        "icon": "Images/weapon/华彩乐段.png",
+        "stats": {
+            "atk": 0,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "呼啸重音",
+        "name": "呼啸重音",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 27,
+        "secondary": "共鸣效率：11.5%",
+        "exclusive": null,
+        "icon": "Images/weapon/呼啸重音.png",
+        "stats": {
+            "atk": 54,
+            "hp": 0,
+            "skillDmg": 0.12,
+            "ultDmg": 0.24,
+            "crit": 0
+        }
+    },
+    {
+        "id": "奇幻变奏",
+        "name": "奇幻变奏",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 27,
+        "secondary": "共鸣效率：11.5%",
+        "exclusive": null,
+        "icon": "Images/weapon/奇幻变奏.png",
+        "stats": {
+            "atk": 54,
+            "hp": 0,
+            "skillDmg": 0.12,
+            "ultDmg": 0.24,
+            "crit": 0
+        }
+    },
+    {
+        "id": "重破刃-41型",
+        "name": "重破刃-41型",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 33,
+        "secondary": "共鸣效率：7.2%",
+        "exclusive": null,
+        "icon": "Images/weapon/重破刃-41型.png",
+        "stats": {
+            "atk": 99,
+            "hp": 0,
+            "skillDmg": 0.15000000000000002,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "瞬斩刀-18型",
+        "name": "瞬斩刀-18型",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 31,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/瞬斩刀-18型.png",
+        "stats": {
+            "atk": 93,
+            "hp": 0,
+            "skillDmg": 0.15000000000000002,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "纹秋",
+        "name": "纹秋",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 0,
+        "secondary": "暴击率：14.9%",
+        "exclusive": null,
+        "icon": "Images/weapon/纹秋.png",
+        "stats": {
+            "atk": 0,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0.149
+        }
+    },
+    {
+        "id": "穿击枪-26型",
+        "name": "穿击枪-26型",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 31,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/穿击枪-26型.png",
+        "stats": {
+            "atk": 93,
+            "hp": 0,
+            "skillDmg": 0.15000000000000002,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "钢影拳-21丁型",
+        "name": "钢影拳-21丁型",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 31,
+        "secondary": "共鸣效率：8.6%",
+        "exclusive": null,
+        "icon": "Images/weapon/钢影拳-21丁型.png",
+        "stats": {
+            "atk": 62,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "鸣动仪-25型",
+        "name": "鸣动仪-25型",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 27,
+        "secondary": "共鸣效率：11.5%",
+        "exclusive": null,
+        "icon": "Images/weapon/鸣动仪-25型.png",
+        "stats": {
+            "atk": 54,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "永夜长明",
+        "name": "永夜长明",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 27,
+        "secondary": "防御力：13.6%",
+        "exclusive": null,
+        "icon": "Images/weapon/永夜长明.png",
+        "stats": {
+            "atk": 54,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "不归孤军",
+        "name": "不归孤军",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 33,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/不归孤军.png",
+        "stats": {
+            "atk": 66,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "无眠烈火",
+        "name": "无眠烈火",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 33,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/无眠烈火.png",
+        "stats": {
+            "atk": 66,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "袍泽之固",
+        "name": "袍泽之固",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 27,
+        "secondary": "防御力：13.6%",
+        "exclusive": null,
+        "icon": "Images/weapon/袍泽之固.png",
+        "stats": {
+            "atk": 54,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "今州守望",
+        "name": "今州守望",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 31,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/今州守望.png",
+        "stats": {
+            "atk": 62,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "东落",
+        "name": "东落",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 33,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/东落.png",
+        "stats": {
+            "atk": 66,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "西升",
+        "name": "西升",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 33,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/西升.png",
+        "stats": {
+            "atk": 66,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "飞逝",
+        "name": "飞逝",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 33,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/飞逝.png",
+        "stats": {
+            "atk": 66,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "骇行",
+        "name": "骇行",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 33,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/骇行.png",
+        "stats": {
+            "atk": 66,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "异度",
+        "name": "异度",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 33,
+        "secondary": "生命：6.7%",
+        "exclusive": null,
+        "icon": "Images/weapon/异度.png",
+        "stats": {
+            "atk": 66,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "钧天正音",
+        "name": "钧天正音",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 24,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/钧天正音.png",
+        "stats": {
+            "atk": 48,
+            "hp": 0,
+            "skillDmg": 0.12,
+            "ultDmg": 0.24,
+            "crit": 0
+        }
+    },
+    {
+        "id": "戍关长刃·定军",
+        "name": "戍关长刃·定军",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 26,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/戍关长刃·定军.png",
+        "stats": {
+            "atk": 78,
+            "hp": 0,
+            "skillDmg": 0.15000000000000002,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "戍关迅刀·镇海",
+        "name": "戍关迅刀·镇海",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 24,
+        "secondary": "生命：6.7%",
+        "exclusive": null,
+        "icon": "Images/weapon/戍关迅刀·镇海.png",
+        "stats": {
+            "atk": 72,
+            "hp": 0,
+            "skillDmg": 0.15000000000000002,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "戍关佩枪·平云",
+        "name": "戍关佩枪·平云",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 24,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/戍关佩枪·平云.png",
+        "stats": {
+            "atk": 72,
+            "hp": 0,
+            "skillDmg": 0.15000000000000002,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "戍关臂铠·拔山",
+        "name": "戍关臂铠·拔山",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 24,
+        "secondary": "防御力：8.5%",
+        "exclusive": null,
+        "icon": "Images/weapon/戍关臂铠·拔山.png",
+        "stats": {
+            "atk": 24,
+            "hp": 1200,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "戍关音感仪·留光",
+        "name": "戍关音感仪·留光",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 26,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/戍关音感仪·留光.png",
+        "stats": {
+            "atk": 52,
+            "hp": 0,
+            "skillDmg": 0.12,
+            "ultDmg": 0.24,
+            "crit": 0
+        }
+    },
+    {
+        "id": "远行者长刃·辟路",
+        "name": "远行者长刃·辟路",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 24,
+        "secondary": "共鸣效率：7.2%",
+        "exclusive": null,
+        "icon": "Images/weapon/远行者长刃·辟路.png",
+        "stats": {
+            "atk": 72,
+            "hp": 0,
+            "skillDmg": 0.15000000000000002,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "远行者迅刀·旅迹",
+        "name": "远行者迅刀·旅迹",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 24,
+        "secondary": "共鸣效率：7.2%",
+        "exclusive": null,
+        "icon": "Images/weapon/远行者迅刀·旅迹.png",
+        "stats": {
+            "atk": 72,
+            "hp": 0,
+            "skillDmg": 0.15000000000000002,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "远行者佩枪·洞察",
+        "name": "远行者佩枪·洞察",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 24,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/远行者佩枪·洞察.png",
+        "stats": {
+            "atk": 72,
+            "hp": 0,
+            "skillDmg": 0.15000000000000002,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "远行者臂铠·破障",
+        "name": "远行者臂铠·破障",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 26,
+        "secondary": "防御力：6.8%",
+        "exclusive": null,
+        "icon": "Images/weapon/远行者臂铠·破障.png",
+        "stats": {
+            "atk": 26,
+            "hp": 1200,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "远行者矩阵·探幽",
+        "name": "远行者矩阵·探幽",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 24,
+        "secondary": "共鸣效率：7.2%",
+        "exclusive": null,
+        "icon": "Images/weapon/远行者矩阵·探幽.png",
+        "stats": {
+            "atk": 48,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "源能长刃·测壹",
+        "name": "源能长刃·测壹",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 24,
+        "secondary": "防御力：8.5%",
+        "exclusive": null,
+        "icon": "Images/weapon/源能长刃·测壹.png",
+        "stats": {
+            "atk": 72,
+            "hp": 0,
+            "skillDmg": 0.15000000000000002,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "源能迅刀·测贰",
+        "name": "源能迅刀·测贰",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 26,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/源能迅刀·测贰.png",
+        "stats": {
+            "atk": 78,
+            "hp": 0,
+            "skillDmg": 0.15000000000000002,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "源能佩枪·测叁",
+        "name": "源能佩枪·测叁",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 26,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/源能佩枪·测叁.png",
+        "stats": {
+            "atk": 78,
+            "hp": 0,
+            "skillDmg": 0.15000000000000002,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "源能臂铠·测肆",
+        "name": "源能臂铠·测肆",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 24,
+        "secondary": "暴击伤害：9.0%",
+        "exclusive": null,
+        "icon": "Images/weapon/源能臂铠·测肆.png",
+        "stats": {
+            "atk": 24,
+            "hp": 1200,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0.09
+        }
+    },
+    {
+        "id": "源能音感仪·测五",
+        "name": "源能音感仪·测五",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 24,
+        "secondary": "生命：6.7%",
+        "exclusive": null,
+        "icon": "Images/weapon/源能音感仪·测五.png",
+        "stats": {
+            "atk": 48,
+            "hp": 0,
+            "skillDmg": 0.12,
+            "ultDmg": 0.24,
+            "crit": 0
+        }
+    },
+    {
+        "id": "暗夜长刃·玄明",
+        "name": "暗夜长刃·玄明",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 26,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/暗夜长刃·玄明.png",
+        "stats": {
+            "atk": 78,
+            "hp": 0,
+            "skillDmg": 0.15000000000000002,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "暗夜迅刀·黑闪",
+        "name": "暗夜迅刀·黑闪",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 26,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/暗夜迅刀·黑闪.png",
+        "stats": {
+            "atk": 78,
+            "hp": 0,
+            "skillDmg": 0.15000000000000002,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "暗夜佩枪·暗星",
+        "name": "暗夜佩枪·暗星",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 26,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/暗夜佩枪·暗星.png",
+        "stats": {
+            "atk": 78,
+            "hp": 0,
+            "skillDmg": 0.15000000000000002,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "暗夜臂铠·夜芒",
+        "name": "暗夜臂铠·夜芒",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 26,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/暗夜臂铠·夜芒.png",
+        "stats": {
+            "atk": 26,
+            "hp": 1200,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "暗夜矩阵·暝光",
+        "name": "暗夜矩阵·暝光",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 26,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/暗夜矩阵·暝光.png",
+        "stats": {
+            "atk": 52,
+            "hp": 0,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "原初长刃·朴石",
+        "name": "原初长刃·朴石",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 275,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/原初长刃·朴石.png",
+        "stats": {
+            "atk": 275,
+            "hp": 1200,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "原初迅刀·鸣雨",
+        "name": "原初迅刀·鸣雨",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 275,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/原初迅刀·鸣雨.png",
+        "stats": {
+            "atk": 825,
+            "hp": 0,
+            "skillDmg": 0.15000000000000002,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "原初佩枪·穿林",
+        "name": "原初佩枪·穿林",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 275,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/原初佩枪·穿林.png",
+        "stats": {
+            "atk": 825,
+            "hp": 0,
+            "skillDmg": 0.15000000000000002,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "原初臂铠·磐岩",
+        "name": "原初臂铠·磐岩",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 22,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/原初臂铠·磐岩.png",
+        "stats": {
+            "atk": 22,
+            "hp": 1200,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "原初音感仪·听浪",
+        "name": "原初音感仪·听浪",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 13,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/原初音感仪·听浪.png",
+        "stats": {
+            "atk": 26,
+            "hp": 0,
+            "skillDmg": 0.12,
+            "ultDmg": 0.24,
+            "crit": 0
+        }
+    },
+    {
+        "id": "教学长刃",
+        "name": "教学长刃",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 250,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/教学长刃.png",
+        "stats": {
+            "atk": 750,
+            "hp": 0,
+            "skillDmg": 0.15000000000000002,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "教学迅刀",
+        "name": "教学迅刀",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 250,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/教学迅刀.png",
+        "stats": {
+            "atk": 750,
+            "hp": 0,
+            "skillDmg": 0.15000000000000002,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "教学佩枪",
+        "name": "教学佩枪",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 250,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/教学佩枪.png",
+        "stats": {
+            "atk": 750,
+            "hp": 0,
+            "skillDmg": 0.15000000000000002,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "教学臂铠",
+        "name": "教学臂铠",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 250,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/教学臂铠.png",
+        "stats": {
+            "atk": 250,
+            "hp": 1200,
+            "skillDmg": 0,
+            "ultDmg": 0,
+            "crit": 0
+        }
+    },
+    {
+        "id": "教学音感仪",
+        "name": "教学音感仪",
+        "rarity": 3,
+        "price": 1000,
+        "atk": 250,
+        "secondary": "",
+        "exclusive": null,
+        "icon": "Images/weapon/教学音感仪.png",
+        "stats": {
+            "atk": 500,
+            "hp": 0,
+            "skillDmg": 0.12,
+            "ultDmg": 0.24,
+            "crit": 0
+        }
+    }
+]

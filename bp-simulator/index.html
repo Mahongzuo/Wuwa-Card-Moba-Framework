@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>鸣潮卡牌对战：选人模拟原型</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="https://unpkg.com/peerjs@1.5.2/dist/peerjs.min.js"></script>
+</head>
+
+<body>
+  <div id="toast-container"></div>
+  <div id="app">
+    <header>
+      <a href="./home.html" style="color:#888;text-decoration:none;font-size:0.85rem;display:inline-block;margin-bottom:8px;">&larr; 返回首页</a>
+      <h1>鸣潮卡牌对战：BP 模拟器</h1>
+      <div class="mode-selector">
+        <button id="mode-pve" class="mode-btn active">单机对战 (VS AI)</button>
+        <button id="mode-pvp" class="mode-btn">联机对战 (P2P)</button>
+      </div>
+      <div id="status-bar" class="status-bar">
+        <span id="game-status">PLAYER 1 正在挑选...</span>
+      </div>
+      <div id="p2p-info" class="p2p-info hidden">
+        我的 ID: <span id="my-peer-id">...</span> |
+        <input type="text" id="join-peer-id" placeholder="输入好友 ID 加入">
+        <button id="join-btn">连接好友</button>
+      </div>
+    </header>
+
+    <main class="battle-setup">
+      <!-- Player 1 Profile -->
+      <section class="player-panel" id="p1-panel">
+        <div class="player-header">PLAYER 1</div>
+        <div class="team-slots" id="p1-slots">
+          <div class="slot empty"></div>
+          <div class="slot empty"></div>
+          <div class="slot empty"></div>
+        </div>
+      </section>
+
+      <!-- Character Grid -->
+      <section class="selection-area">
+        <div class="filter-bar">
+          <input type="text" id="char-search" placeholder="搜索共鸣者名称...">
+          <div class="element-filters" id="element-filters">
+            <!-- Filters added by JS -->
+          </div>
+        </div>
+        <div class="character-grid" id="character-grid">
+          <!-- Cards added by JS -->
+        </div>
+      </section>
+
+      <!-- Player 2 Profile -->
+      <section class="player-panel" id="p2-panel">
+        <div class="player-header">PLAYER 2</div>
+        <div class="team-slots" id="p2-slots">
+          <div class="slot empty"></div>
+          <div class="slot empty"></div>
+          <div class="slot empty"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Battle Overlay (全屏对战层) -->
+    <div id="battle-overlay" class="hidden">
+      <div class="battle-scene">
+        <div class="battle-top">
+          <!-- P1 全队状态 -->
+          <div class="player-hud-group" id="p1-hud-group">
+            <div class="team-pips" id="p1-team-pips">
+              <!-- 3人头像阵列 -->
+            </div>
+            <div class="active-info">
+              <div class="hud-name" id="p1-active-name">P1 角色</div>
+              <div class="hp-bar-container">
+                <div id="p1-hp-fill" class="hp-fill"></div>
+                <span class="hp-text" id="p1-hp-text">0 / 0</span>
+              </div>
+              <div class="ap-container" id="p1-ap-pips"></div>
+            </div>
+          </div>
+
+          <div class="vs-label">VS</div>
+
+          <!-- P2 全队状态 -->
+          <div class="player-hud-group" id="p2-hud-group">
+            <div class="active-info">
+              <div class="hud-name" id="p2-active-name">P2 角色</div>
+              <div class="hp-bar-container">
+                <div id="p2-hp-fill" class="hp-fill"></div>
+                <span class="hp-text" id="p2-hp-text">0 / 0</span>
+              </div>
+              <div class="ap-container" id="p2-ap-pips"></div>
+            </div>
+            <div class="team-pips" id="p2-team-pips">
+              <!-- 3人头像阵列 -->
+            </div>
+          </div>
+        </div>
+
+        <div class="battle-arena">
+          <div id="p1-char-view" class="character-view"></div>
+          <div id="p2-char-view" class="character-view"></div>
+          <!-- 伤害特效层 -->
+          <div id="fx-layer"></div>
+        </div>
+
+        <div class="battle-controls">
+          <div class="action-buttons">
+            <button class="skill-btn" data-skill="常态攻击">常态攻击 (0.5 AP)</button>
+            <button class="skill-btn" data-skill="共鸣技能">共鸣技能 (1 AP)</button>
+            <button class="skill-btn" data-skill="共鸣解放">共鸣解放 (1 AP)</button>
+            <button class="skill-btn outro" id="outro-btn">延奏技能 (0.5 AP)</button>
+          </div>
+          <div class="limit-indicator">
+            <div id="p1-limits">S: 2/2 | R: 2/2</div>
+            <div id="p2-limits">S: 2/2 | R: 2/2</div>
+          </div>
+          <div class="ui-buttons">
+            <button id="end-turn-btn">结束回合</button>
+            <button id="exit-battle-btn">认输/退出</button>
+          </div>
+        </div>
+
+        <div id="battle-log"></div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <button id="reset-btn">重置对战</button>
+      <button id="start-battle-btn" disabled>开始战斗</button>
+    </footer>
+  </div>
+  <script type="module" src="/main.js"></script>
+</body>
+
+</html>

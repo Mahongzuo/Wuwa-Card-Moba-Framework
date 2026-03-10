@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>鸣潮 MOBA 对战</title>
+  <link rel="stylesheet" href="./moba.css">
+  <script src="https://unpkg.com/peerjs@1.5.2/dist/peerjs.min.js"></script>
+</head>
+<body>
+  <!-- ── 大厅：模式选择 ── -->
+  <div id="lobby-screen" class="screen">
+    <div class="lobby-container">
+      <a href="./home.html" class="back-link">&larr; 返回首页</a>
+      <h1 class="lobby-title">MOBA 对战</h1>
+      <p class="lobby-sub">选择对战模式</p>
+      <div class="lobby-modes">
+        <button class="lobby-btn" data-mode="1v1" data-match="pve">
+          <span class="btn-title">1v1 人机</span>
+          <span class="btn-desc">单路对线，与 AI 单挑</span>
+        </button>
+        <button class="lobby-btn" data-mode="3v3" data-match="pve">
+          <span class="btn-title">3v3 人机</span>
+          <span class="btn-desc">三路激战，2 名 AI 队友</span>
+        </button>
+        <button class="lobby-btn" data-mode="1v1" data-match="pvp">
+          <span class="btn-title">1v1 对战</span>
+          <span class="btn-desc">P2P 联机</span>
+        </button>
+        <button class="lobby-btn" data-mode="3v3" data-match="pvp">
+          <span class="btn-title">3v3 对战</span>
+          <span class="btn-desc">P2P 联机</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── P2P 连接 ── -->
+  <div id="p2p-screen" class="screen hidden">
+    <div class="p2p-container">
+      <a href="#" class="back-link" id="p2p-back">&larr; 返回大厅</a>
+      <h2 class="p2p-title">P2P 联机</h2>
+      <p class="p2p-sub" id="p2p-mode-label">1v1 对战</p>
+
+      <div class="p2p-panel">
+        <div class="p2p-section">
+          <h3>创建房间</h3>
+          <p class="p2p-hint">分享以下 ID 给好友</p>
+          <div class="p2p-id-box">
+            <span id="my-peer-id">生成中...</span>
+            <button class="p2p-copy-btn" id="copy-id-btn" title="复制">复制</button>
+          </div>
+        </div>
+
+        <div class="p2p-divider"><span>或</span></div>
+
+        <div class="p2p-section">
+          <h3>加入房间</h3>
+          <p class="p2p-hint">输入好友的房间 ID</p>
+          <div class="p2p-join-row">
+            <input type="text" id="join-peer-id" placeholder="输入对方 ID...">
+            <button class="p2p-join-btn" id="join-btn">加入</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="p2p-status hidden" id="p2p-status">
+        <div class="p2p-status-dot"></div>
+        <span id="p2p-status-text">正在连接...</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 英雄选择 ── -->
+  <div id="hero-select-screen" class="screen hidden">
+    <div class="select-container">
+      <h2 class="select-title">选择你的共鸣者</h2>
+      <div class="select-info">
+        <span id="select-mode-label"></span>
+      </div>
+      <div class="filter-bar">
+        <input type="text" id="hero-search" placeholder="搜索共鸣者...">
+        <div class="element-filters" id="element-filters"></div>
+      </div>
+      <div class="hero-grid" id="hero-grid"></div>
+      <div class="select-footer">
+        <div class="selected-hero" id="selected-hero">
+          <div class="selected-hero-img" id="selected-hero-img"></div>
+          <div class="selected-hero-info">
+            <div id="selected-hero-name">未选择</div>
+            <div id="selected-hero-stats"></div>
+          </div>
+        </div>
+        <div class="pvp-ready-status hidden" id="pvp-ready-status">
+          <span id="pvp-ready-text">等待对方选择...</span>
+        </div>
+        <button class="confirm-btn" id="confirm-hero-btn" disabled>确认出战</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 游戏画面 ── -->
+  <div id="game-screen" class="screen hidden">
+    <canvas id="game-canvas"></canvas>
+    <canvas id="minimap-canvas" width="220" height="220"></canvas>
+    <div id="hud-container"></div>
+  </div>
+
+  <script type="module" src="/moba-main.js"></script>
+</body>
+</html>

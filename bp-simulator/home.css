@@ -1,0 +1,134 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  min-height: 100vh;
+  background: #0a0a12;
+  color: #e0e0e0;
+  font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.home-container {
+  text-align: center;
+  padding: 40px 20px;
+  max-width: 900px;
+  width: 100%;
+}
+
+.home-header { margin-bottom: 50px; }
+
+.home-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #66ccff, #ff66aa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 12px;
+}
+
+.home-subtitle {
+  font-size: 1.1rem;
+  color: #888;
+}
+
+.mode-cards {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.mode-card {
+  flex: 1;
+  min-width: 300px;
+  max-width: 400px;
+  background: #14141e;
+  border: 1px solid #2a2a3a;
+  border-radius: 16px;
+  padding: 40px 30px 30px;
+  text-decoration: none;
+  color: #e0e0e0;
+  transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.mode-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  border-radius: 16px 16px 0 0;
+}
+
+.card-mode::before { background: linear-gradient(90deg, #4da6ff, #66ccff); }
+.moba-mode::before { background: linear-gradient(90deg, #ff4d4d, #ff8800); }
+
+.mode-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.5);
+}
+
+.card-mode:hover { border-color: #4da6ff; }
+.moba-mode:hover { border-color: #ff4d4d; }
+
+.card-icon {
+  font-size: 2.4rem;
+  margin-bottom: 16px;
+  opacity: 0.6;
+}
+
+.mode-card h2 {
+  font-size: 1.6rem;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.card-mode h2 { color: #66ccff; }
+.moba-mode h2 { color: #ff6666; }
+
+.mode-card p {
+  font-size: 0.95rem;
+  color: #999;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.card-tags {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.tag {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  background: #1e1e2e;
+  border: 1px solid #333;
+  color: #aaa;
+}
+
+.card-enter {
+  font-size: 0.95rem;
+  font-weight: 600;
+  opacity: 0;
+  transition: opacity 0.25s;
+}
+
+.card-mode .card-enter { color: #66ccff; }
+.moba-mode .card-enter { color: #ff6666; }
+
+.mode-card:hover .card-enter { opacity: 1; }
+
+.home-footer {
+  margin-top: 60px;
+  font-size: 0.8rem;
+  color: #555;
+}
